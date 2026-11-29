@@ -3,7 +3,7 @@
   "releaseName": "NOVA 2.0",
   "packageVersion": "2.0.16",
   "packageFolderName": "Nova",
-  "createdUtc": "2026-11-28T14:11:12.906976+00:00",
+  "createdUtc": "2026-11-29T12:35:41.819748Z",
   "hashAlgorithm": "SHA256",
   "content": {
     "baseUrl": "relay://109.73.196.175:443/blobs/",
@@ -21567,7 +21567,7 @@
         {
           "path": "Override/CIV5Units_Mongol.xml",
           "size": 10115557,
-          "hash": "aa652a18b2ee5f6a857ea71096b06841cffd27735195f704b6938753015e01b6"
+          "hash": "66f9aa2693be9a9d433c483c109974d6b4d6fa64e2eeecd095e1ac2385dfcbf1"
         },
         {
           "path": "Override/CIV5Units_Mongol.xmlmerchant_icon_fix",
