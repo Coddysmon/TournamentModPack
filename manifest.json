@@ -43749,7 +43749,8 @@
   },
   "relay": {
     "enabled": false,
-    "autoEnable": false
+    "autoEnable": false,
+    "host": ""
   },
   "rating": {
     "url": "https://nova-migration-staging.coddysmon123.workers.dev",
