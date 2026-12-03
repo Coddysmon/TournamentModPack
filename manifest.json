@@ -43748,23 +43748,8 @@
     "Any": true
   },
   "relay": {
-    "host": "109.73.196.175",
-    "port": 443,
-    "fallbackPort": 0,
-    "enabled": true,
-    "autoEnable": true,
-    "nodes": [
-      {
-        "id": "fra",
-        "host": "37.220.81.47",
-        "port": 443,
-        "tlsKey": "bdf5d65999ca0c7b6078c26afe0497b6e09950024c1bd3e05f4bbdaa33b03956",
-        "label": "Франкфурт",
-        "IsUsable": true,
-        "Name": "Франкфурт"
-      }
-    ],
-    "IsUsable": true
+    "enabled": false,
+    "autoEnable": false
   },
   "rating": {
     "url": "https://nova-migration-staging.coddysmon123.workers.dev",
@@ -43778,10 +43763,10 @@
     "discord": "https://discord.gg/SxzjCCcQMJ"
   },
   "client": {
-    "version": "0.3.131",
-    "url": "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/nova-client-0.3.131-win-x64.zip",
-    "sha256": "4e2f12b6c3520b5a9f15c847282b5124014c34bfb56efc5fa42f1b7c39e81dfe",
-    "size": 62791780,
+    "version": "0.3.132",
+    "url": "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/nova-client-0.3.132-win-x64.zip",
+    "sha256": "f044eaa2eee9fa57e35696ccd2ad02f175882fda153975915115a7b0178dfe42",
+    "size": 62778810,
     "IsUsable": true
   }
 }
