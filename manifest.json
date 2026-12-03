@@ -43778,10 +43778,10 @@
     "discord": "https://discord.gg/SxzjCCcQMJ"
   },
   "client": {
-    "version": "0.3.130",
-    "url": "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/nova-client-0.3.130-win-x64.zip",
-    "sha256": "8b7fbf177311f4d02df6f1889d5484811232cb65fc8eb2fd8bfc015b73619a87",
-    "size": 62985174,
+    "version": "0.3.131",
+    "url": "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/nova-client-0.3.131-win-x64.zip",
+    "sha256": "4e2f12b6c3520b5a9f15c847282b5124014c34bfb56efc5fa42f1b7c39e81dfe",
+    "size": 62791780,
     "IsUsable": true
   }
 }
