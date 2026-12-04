@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "releaseName": "NOVA 2.0",
-  "packageVersion": "2.0.16",
+  "packageVersion": "2.0.17",
   "packageFolderName": "Nova",
-  "createdUtc": "2026-11-29T12:35:41.819748Z",
+  "createdUtc": "2026-12-04T14:05:49.542Z",
   "hashAlgorithm": "SHA256",
   "content": {
     "baseUrl": "https://github.com/Coddysmon/TournamentModPack/releases/download/patch-2.0.15/",
@@ -14871,6 +14871,12 @@
       ],
       "fff0e5261e7638cfbcf65663cab70dad56c4da451817c70b5ec468a7c35de8ca": [
         "https://github.com/Coddysmon/TournamentModPack/releases/download/cas3/fff0e5261e7638cfbcf65663cab70dad56c4da451817c70b5ec468a7c35de8ca"
+      ],
+      "21eb381b5ac0edc3516c7658c86627eac93b0e8e3210edc97c51a5dc05dfa316": [
+        "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/21eb381b5ac0edc3516c7658c86627eac93b0e8e3210edc97c51a5dc05dfa316"
+      ],
+      "5a69c43c1f3f2174124a135aac1a5872598def83764a3a7cc46483bd366c6b12": [
+        "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/5a69c43c1f3f2174124a135aac1a5872598def83764a3a7cc46483bd366c6b12"
       ]
     }
   },
@@ -33650,8 +33656,8 @@
         },
         {
           "path": "CvGameCore_Expansion2.dll",
-          "size": 4571648,
-          "hash": "b1fe904dc7d6959df9cc993800688bd4e00ea98d09bea5a85e8a5ff6106e589c"
+          "size": 4572160,
+          "hash": "21eb381b5ac0edc3516c7658c86627eac93b0e8e3210edc97c51a5dc05dfa316"
         },
         {
           "path": "Fonts/EmoteIcons_Patch.ggxml",
@@ -36841,7 +36847,7 @@
         {
           "path": "PATCH_VERSION.txt",
           "size": 8,
-          "hash": "ff5718d8c8e373e0eaeae7ebcfe791ba3ce41675d2a6d3898a4c5f8d07a7a0af"
+          "hash": "5a69c43c1f3f2174124a135aac1a5872598def83764a3a7cc46483bd366c6b12"
         },
         {
           "path": "SkinShots/10TP.png",
@@ -43757,17 +43763,17 @@
     "enabled": true
   },
   "pass": {
-    "url": "relay://109.73.196.175:443",
+    "url": "https://nova-migration-staging.coddysmon123.workers.dev",
     "enabled": true
   },
   "community": {
     "discord": "https://discord.gg/SxzjCCcQMJ"
   },
   "client": {
-    "version": "0.3.132",
-    "url": "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/nova-client-0.3.132-win-x64.zip",
-    "sha256": "f044eaa2eee9fa57e35696ccd2ad02f175882fda153975915115a7b0178dfe42",
-    "size": 62778810,
+    "version": "0.3.133",
+    "url": "https://github.com/Coddysmon/TournamentModPack/releases/download/cas10/nova-client-0.3.133-win-x64.zip",
+    "sha256": "e528a4500a2d307528898ad1cdfc7b54e684b184ae8bcd5f4961686992c9d7b3",
+    "size": 62972462,
     "IsUsable": true
   }
 }

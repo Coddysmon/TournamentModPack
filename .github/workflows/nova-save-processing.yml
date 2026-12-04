@@ -1,0 +1,25 @@
+name: Bounded private save processing
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: nova-save-processing
+  cancel-in-progress: false
+jobs:
+  parse:
+    if: github.repository == 'Coddysmon/TournamentModPack'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/nova-save-bootstrap.mjs
+          sparse-checkout-cone-mode: false
+      - name: Process at most four private saves
+        env:
+          SAVE_PROCESSOR_KEY: ${{ secrets.SAVE_PROCESSOR_KEY }}
+        run: node .github/nova-save-bootstrap.mjs
